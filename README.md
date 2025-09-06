@@ -1,2 +1,16 @@
-# discord-guild-collector
-A Python Discord bot with SOCKS5 proxy support that collects and logs guild members in real-time.  Discord bot (Python, discord.py) for userlist collection — with SOCKS5 proxy support.  Farvahar Discord bot: collects guild usernames, updates in real-time, supports SOCKS5.  Lightweight Discord userlist logger bot with SOCKS5 proxy integration.
+# Discord Bot Project
+
+این پروژه یک بات دیسکورد ساده با پایتون است که:
+- لیست اعضای یک گیلد را جمع‌آوری و ذخیره می‌کند.
+- از پروکسی SOCKS5 پشتیبانی می‌کند.
+- هوک‌های on_ready, on_member_join, on_member_remove دارد.
+- هر ۲۰ دقیقه یکبار لیست کاربران را renew می‌کند.
+
+## نصب و اجرا
+1. پیش‌نیازها را نصب کنید:
+   ```bash
+   pip install -r requirements.txt
+   ```
+2. فایل `config.py` را با توکن و آیدی گیلد خود پر کنید.
+3. در ویندوز روی `run_and_setup.bat` دوبار کلیک کنید.
+
